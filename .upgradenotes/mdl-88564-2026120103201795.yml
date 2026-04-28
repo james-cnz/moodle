@@ -1,0 +1,18 @@
+issueNumber: mdl-88564
+notes:
+  core_courseformat:
+    - message: >-
+        The use of sectionreturn for setting the current section in AJAX actions
+        is deprecated, and should be replaced with pagesectionid. This includes
+        use in:
+        - course/format/amd/src/local/content.js
+        - course/format/amd/src/local/content/section.js
+        - course/format/amd/src/local/courseeditor/courseeditor.js
+        - course/format/classes/output/local/content.php
+        - course/format/templates/local/content.mustache
+      type: deprecated
+    - message: >-
+        \core_courseformat\base:section_action() and helper function
+        \core_courseformat\base::get_section_modules_updated() are deprecated. 
+        These are no longer needed since MDL-82342.
+      type: deprecated
