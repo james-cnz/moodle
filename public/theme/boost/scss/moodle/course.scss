@@ -19,8 +19,8 @@ $divider-hover-color: $primary !default;
 }
 
 // Re-style ordered list in course content.
-.course-content .section-item,
-.course-content .section-item .activity-item {
+.course-content .course-section,
+.course-content .course-section .activity-item {
     ul {
         list-style: disc;
         ul {
