@@ -1,0 +1,7 @@
+parameters:
+    bootstrapFiles:
+        - admin/cli/phpstan_bootstrap.php
+    scanFiles:
+        - config-dist.php
+    scanDirectories:
+        - public/lib

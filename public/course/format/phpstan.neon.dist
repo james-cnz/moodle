@@ -1,0 +1,21 @@
+includes:
+    - ../../../phpstan.neon.dist
+parameters:
+    scanFiles:
+        - ../../backup/backup.class.php
+        - ../../backup/controller/backup_controller.class.php
+        - ../../backup/controller/restore_controller.class.php
+        - ../../backup/moodle2/restore_format_plugin.class.php
+        - ../../backup/util/structure/restore_path_element.class.php
+        - ../../blog/lib.php
+        - ../../calendar/lib.php
+        - ../../completion/criteria/completion_criteria_activity.php
+        - ../../group/lib.php
+        - ../../lib/adminlib.php
+        - ../../lib/external/classes/external_api.php
+        - ../../mod/forum/lib.php
+        - ../editsection_form.php
+        - ../lib.php
+        - ../modlib.php
+        - ../renderer.php
+        - ../tests/fixtures/testable_course_edit_form.php

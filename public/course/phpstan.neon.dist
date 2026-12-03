@@ -1,0 +1,45 @@
+includes:
+    - ../../phpstan.neon.dist
+parameters:
+    scanFiles:
+        - ../analytics/tests/classes/mlbackend_helper_trait.php
+        - ../backup/backup.class.php
+        - ../backup/controller/backup_controller.class.php
+        - ../backup/controller/restore_controller.class.php
+        - ../backup/moodle2/restore_format_plugin.class.php
+        - ../backup/util/dbops/restore_dbops.class.php
+        - ../backup/util/helper/async_helper.class.php
+        - ../backup/util/helper/backup_helper.class.php
+        - ../backup/util/settings/backup_setting.class.php
+        - ../backup/util/structure/restore_path_element.class.php
+        - ../blog/lib.php
+        - ../blog/locallib.php
+        - ../calendar/externallib.php
+        - ../calendar/lib.php
+        - ../cohort/lib.php
+        - ../completion/completion_aggregation.php
+        - ../completion/criteria/completion_criteria_activity.php
+        - ../completion/criteria/completion_criteria_date.php
+        - ../completion/criteria/completion_criteria_duration.php
+        - ../completion/criteria/completion_criteria_unenrol.php
+        - ../completion/criteria/completion_criteria_grade.php
+        - ../completion/criteria/completion_criteria_self.php
+        - ../completion/criteria/completion_criteria_role.php
+        - ../enrol/imsenterprise/tests/imsenterprise_test.php
+        - ../grade/grading/lib.php
+        - ../group/lib.php
+        - ../lib/adminlib.php
+        - ../lib/external/classes/external_api.php
+        - ../lib/phpunit/classes/advanced_testcase.php
+        - ../mod/assign/lib.php
+        - ../mod/assign/tests/externallib_advanced_testcase.php
+        - ../mod/forum/lib.php
+        - ../mod/glossary/lib.php
+        - ../notes/lib.php
+        - ../rating/lib.php
+        - ../reportbuilder/tests/classes/core_reportbuilder_testcase.php
+        - ../repository/lib.php
+        - ../search/tests/fixtures/testable_core_search.php
+        - ../user/lib.php
+        - classes/section_info.php
+        - tests/external/view_module_instance_list_test.php
