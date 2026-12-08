@@ -169,6 +169,7 @@ class section implements named_templatable, renderable {
         $haspartials['header'] = $this->add_header_data($data, $output);
         $haspartials['cm'] = $this->add_cm_data($data, $output);
         $this->add_format_data($data, $haspartials, $output);
+        $data->iscollapsible = !$data->iscoursedisplaymultipage && !$data->sitehome && !$data->displayonesection;
 
         return $data;
     }

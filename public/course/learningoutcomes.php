@@ -103,6 +103,7 @@ if (empty($CFG->enableoutcomes)) {
                     'cms' => [],
                     'hascms' => false,
                 ],
+                'iscollapsible' => true,
             ];
 
             $mappedmodules = grade_outcome::get_modules_mapped_to_course_outcomes($outcome->id, $course->id);

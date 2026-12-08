@@ -59,7 +59,8 @@
                             }
                         }
                     ]
-                }
+                },
+                "iscollapsible": true
             }
         ]
     }
@@ -102,7 +103,7 @@
                     {{/header}}
                 </div>
 
-                <div id="coursecontentcollapseid{{id}}" class="content course-content-item-content collapse show">
+                <div id="coursecontentcollapseid{{id}}" class="content course-content-item-content{{#iscollapsible}} collapse show{{/iscollapsible}}">
                     {{#summary}}
                         <div data-for="sectioninfo">
                             {{$ core_courseformat/local/content/section/summary }}

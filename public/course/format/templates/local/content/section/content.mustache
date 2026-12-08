@@ -176,7 +176,7 @@
     {{/header}}
 </div>
 <div id="coursecontentcollapseid{{id}}"
-    class="content {{^displayonesection}}course-content-item-content{{/displayonesection}}{{^iscoursedisplaymultipage}}{{^sitehome}}{{^displayonesection}} collapse {{^contentcollapsed}}show{{/contentcollapsed}}{{/displayonesection}}{{/sitehome}}{{/iscoursedisplaymultipage}}">
+    class="content {{^displayonesection}}course-content-item-content{{/displayonesection}}{{#iscollapsible}} collapse {{^contentcollapsed}}show{{/contentcollapsed}}{{/iscollapsible}}">
     <div class="{{#hasavailability}}description{{/hasavailability}}" data-for="sectioninfo">
         {{#isstealth}}
         <div class="alert alert-warning">
