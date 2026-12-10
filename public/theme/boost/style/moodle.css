@@ -35318,16 +35318,16 @@ table.calendartable caption {
   margin: 0;
 }
 
-.course-content .section-item ul,
-.course-content .section-item .activity-item ul {
+.course-content .course-section .summarytext > div ul,
+.course-content .course-section .activity .activity-altcontent > div ul {
   list-style: disc;
 }
-.course-content .section-item ul ul,
-.course-content .section-item .activity-item ul ul {
+.course-content .course-section .summarytext > div ul ul,
+.course-content .course-section .activity .activity-altcontent > div ul ul {
   list-style: circle;
 }
-.course-content .section-item ul ul ul,
-.course-content .section-item .activity-item ul ul ul {
+.course-content .course-section .summarytext > div ul ul ul,
+.course-content .course-section .activity .activity-altcontent > div ul ul ul {
   list-style: square;
 }
 
